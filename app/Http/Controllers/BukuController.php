@@ -1,0 +1,13 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use App\Models\Buku;
+class BukuController extends Controller
+{
+    public function index() {
+    // return "Halo, ini dari Controller!";
+    $data_buku = Buku::all();
+    return view('buku.index', compact('data_buku'));
+}}
